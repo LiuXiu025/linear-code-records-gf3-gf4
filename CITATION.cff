@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these linear codes, generator matrices, or search tools, please cite this dataset."
+title: "Four New Best-Known Linear Codes over GF(3) and GF(4) Improving Eight Entries in codetables.de"
+type: dataset
+authors:
+  - family-names: "Liu"
+    given-names: "Xun"
+    affiliation: "Guangzhou University"
+version: "1.0.0"
+date-released: 2026-12-17
+license: CC-BY-4.0
+repository-code: "https://github.com/LiuXiu025/linear-code-records-gf3-gf4"
+keywords:
+  - linear codes
+  - minimum distance
+  - quasi-twisted codes
+  - Construction X
+  - regular hyperoval
+  - codetables.de

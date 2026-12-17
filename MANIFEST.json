@@ -1,0 +1,102 @@
+{
+  "package": "linear-code-records-gf3-gf4",
+  "version": "1.0.0",
+  "file_count": 19,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 64,
+      "sha256": "e6227fd68cae448eb0a26d88fe264968e4190d10cc10cd1a34ba9884e578924b"
+    },
+    {
+      "path": ".zenodo.json",
+      "bytes": 1801,
+      "sha256": "bf3ce53bd2c3c518d19117a26e13523ab9b86416d8d3efbbc0011202dda40612"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 607,
+      "sha256": "117cf2ad2b1e4fde1a5099f0552104cc49faf7dac8085a4897dd2cbabba79c50"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1785,
+      "sha256": "4f4b89ebe89593e717c478efd2595329128b9dc408be920dd784135d69bf52d7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5054,
+      "sha256": "cbe42de02f5bab502b733785c548c15f7637fff5405e2982b2d80cc90dc30614"
+    },
+    {
+      "path": "paper/PAPER_EN.md",
+      "bytes": 22960,
+      "sha256": "66c3c6ffea52cbdfb39cfba2c40c463451149defff1c08b2d2bedc280cd7ee13"
+    },
+    {
+      "path": "paper/paper.tex",
+      "bytes": 21445,
+      "sha256": "716acd1c501ae7adff6e5edec530e470e2608aee1836d17d6ac23de13318a1c8"
+    },
+    {
+      "path": "results/candidates/hit_q3_n226_k13_d129_AbelianR3_cf51b1.json",
+      "bytes": 8966,
+      "sha256": "8dcb73c3921a05a11ce2ec07a08b398f3659eca065715e2c8160fd7b23592a94"
+    },
+    {
+      "path": "results/candidates/hit_q4_n167_k11_d107_AbelianR2X_9987c0.json",
+      "bytes": 5661,
+      "sha256": "50581b376963f8ff2ee4c4db9511f943e84a5238f4d6c87a13e05d6cd591897b"
+    },
+    {
+      "path": "results/candidates/hit_q4_n182_k10_d120_AbelianR3X2_d5200b.json",
+      "bytes": 5609,
+      "sha256": "222d0b962cd6fb20d7b213492da65548ef88bebd69372729f227f3bc87797423"
+    },
+    {
+      "path": "results/candidates/hit_q4_n214_k10_d142_EigenConstX_5cc0e7.json",
+      "bytes": 4498,
+      "sha256": "ab3b81483c0fe825465c7a1af54c12af7f1e479088a7687fcbe437988ef808ec"
+    },
+    {
+      "path": "results/independent_constructions/hit_q9_n121_k7_d96_EigenConstX_0ea72e.json",
+      "bytes": 1888,
+      "sha256": "33b31a332c04930702134ace87752bf16feefc098d53743fc6a311c33688745d"
+    },
+    {
+      "path": "results/verified_breakthroughs.json",
+      "bytes": 121290,
+      "sha256": "0a2c9f0292ea515e0662762fe2662d07746bd6a671e6e8816b42ef8648c0f88a"
+    },
+    {
+      "path": "results/verify_in_magma.m",
+      "bytes": 42491,
+      "sha256": "9439cc371bc9f3947b18bb38ef1b44220ceaa7c19d18e2634cc2d80b1db34141"
+    },
+    {
+      "path": "results/verify_in_sagemath.py",
+      "bytes": 47133,
+      "sha256": "9ba5eb4fb3b5e0a68fb621bc7f90ccae1c4f125e854d8daabd63e3633db13f78"
+    },
+    {
+      "path": "scripts/verify_code_independent.py",
+      "bytes": 29568,
+      "sha256": "c5a1ac9facbe0a4614a24a7206415b4dd4c9c92b10c4b2174f1252ce848342a3"
+    },
+    {
+      "path": "src/AbelianGen.cs",
+      "bytes": 47825,
+      "sha256": "f70157975eccf0e284effc27c59684a24149ee36bd5ca62c397b865c405ced40"
+    },
+    {
+      "path": "src/CodeHunter.cs",
+      "bytes": 228686,
+      "sha256": "534825e7d1e0ccde9267bbfca073306e56981f754170ca31787f19663174e299"
+    },
+    {
+      "path": "src/run_abelian_fft.py",
+      "bytes": 41415,
+      "sha256": "7c99877889ae91c497adc7f94acf8eeeaf58ae73756a1b5591dc604a42cd2876"
+    }
+  ]
+}

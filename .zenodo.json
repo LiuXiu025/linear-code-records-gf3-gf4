@@ -1,0 +1,24 @@
+{
+  "title": "Four New Best-Known Linear Codes over GF(3) and GF(4) Improving Eight Entries in codetables.de via Abelian-Group Twisted 2D-FFT Search and Regular-Hyperoval Two-Level Construction X",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-17",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "description": "<p>This dataset archives four mutually non-implying root best-known linear error-correcting codes over GF(3) and GF(4)—[214, 10, 142]_4, [182, 10, 120]_4, [167, 11, 107]_4, and [226, 13, 129]_3—each strictly improving the live lower bound on Markus Grassl's codetables.de by +1 and collectively improving eight open [n, k] entries via puncturing and zero-padding.</p><p>Included are explicit generator matrices, complete primal weight enumerators, exact Krawtchouk MacWilliams dual weight enumerator checks, standalone Magma and SageMath verification scripts, an independent Python projective enumerator, source code for the coupled C# log-domain quotient-group generator and NumPy twisted 2D-FFT best-response solver (including two-level regular-hyperoval [6, 3, 4]_4 Construction X), and an English manuscript.</p><p>Disclosure: An earlier sweep also yielded an inequivalent [121, 7, 96]_9 code (A_96 = 5280) compared to eulari/codetables-linear-codes (2026-12-14, A_96 = 3120); it is archived in results/independent_constructions/ without claiming priority. Search engines and verification pipelines were developed and run with autonomous AI assistance.</p>",
+  "creators": [
+    {
+      "name": "Liu, Xun",
+      "affiliation": "Guangzhou University"
+    }
+  ],
+  "keywords": [
+    "linear codes",
+    "error-correcting codes",
+    "minimum distance",
+    "codetables.de",
+    "quasi-twisted codes",
+    "Construction X",
+    "hyperoval",
+    "finite fields"
+  ]
+}
