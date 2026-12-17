@@ -1,8 +1,11 @@
 # Four New Best-Known Linear Codes over GF(3) and GF(4) Improving Eight Entries in `codetables.de`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333803.svg)](https://doi.org/10.5281/zenodo.25333803)
+
 - **Author:** Xun Liu (Guangzhou University)
 - **Date:** 2026-12-17
 - **Repository:** https://github.com/LiuXiu025/linear-code-records-gf3-gf4
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25333803 (`10.5281/zenodo.25333803`)
 - **License:** CC-BY-4.0 (generator matrices, datasets, and manuscript); MIT (software and verification scripts)
 
 ---

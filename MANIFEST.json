@@ -15,8 +15,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 607,
-      "sha256": "117cf2ad2b1e4fde1a5099f0552104cc49faf7dac8085a4897dd2cbabba79c50"
+      "bytes": 638,
+      "sha256": "3818f39081cccb657957251b219834b74a68953e8d4db91b8e6aedcf250f97cb"
     },
     {
       "path": "LICENSE",
@@ -25,8 +25,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5054,
-      "sha256": "cbe42de02f5bab502b733785c548c15f7637fff5405e2982b2d80cc90dc30614"
+      "bytes": 5249,
+      "sha256": "41fbf844a3c214e57adb9cb85f89a38cfcffcffae736975bdd029a35316d63c4"
     },
     {
       "path": "paper/PAPER_EN.md",
