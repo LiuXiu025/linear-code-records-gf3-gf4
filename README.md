@@ -84,7 +84,7 @@ sage results/verify_in_sagemath.py
 
 ---
 
-## Priority & AI-Assistance Disclosures
+## Priority & AI Disclosures
 
 1. **Honest Independent Construction Disclosure (`[121, 7, 96]_9`):** During earlier sweeps, our `EigenConstX` engine independently produced a valid `[121, 7, 96]_9` code over $\mathbb{F}_9$ (`results/independent_constructions/hit_q9_n121_k7_d96_EigenConstX_0ea72e.json`, `A_96 = 5280`, `d_perp = 4`, `B_4 = 4800`, `sha256_short = f100868a6974a32b`). Novelty auditing revealed a prior public announcement of `[121, 7, 96]_9` in `eulari/codetables-linear-codes` (2026-12-14) with `A_96 = 3120`, proving the two codes are inequivalent. Strictly respecting discovery priority, `[121, 7, 96]_9` is archived solely as an inequivalent independent construction and is **not** counted among our four novel root world records.
-2. **Transparent AI-Assistance Statement:** The search algorithms, automation pipelines, verification scripts, and draft documentation in this archive were constructed and executed with autonomous AI coding/research assistance. Every reported minimum distance, dimension, and MacWilliams dual property was deterministically checked by exhaustive projective enumeration across all $(q^k - 1)/(q - 1)$ codewords and exported for independent verification in Magma and SageMath.
+2. **AI Disclosure:** These codes were found and verified by an autonomous AI agent (Google Antigravity) working in sessions started by the author in December 2026. The AI designed and wrote the search programs, ran the searches and the verification, carried out the comparison with codetables.de and other public sources, and wrote the technical note, this README, and the accompanying scripts. The author has not yet repeated the checks independently and has not run Magma. Because the generator matrices are given explicitly, every claim can be checked directly in Magma, SageMath, or with the included Python verifier.

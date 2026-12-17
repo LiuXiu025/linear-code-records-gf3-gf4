@@ -2,7 +2,7 @@
 
 **Author:** Xun Liu (Guangzhou University)  
 **Date:** 2026-12-17  
-**Disclosure:** Prepared with autonomous AI research and verification assistance
+**AI Disclosure:** Found, verified, and written up by an autonomous AI agent (Google Antigravity) in sessions started by the author; the author has not yet repeated the checks independently (see the AI Disclosure section below)
 
 ---
 
@@ -82,6 +82,9 @@ Each root record and its cascade parameter sets were audited on 2026-12-17 again
 
 ### Independent Inequivalent Construction Disclosure (`[121, 7, 96]_9`)
 During earlier sweeps, our `EigenConstX` engine also constructed a valid ternary-extension `[121, 7, 96]_9` linear code over $\mathbb{F}_9$ (`results/independent_constructions/hit_q9_n121_k7_d96_EigenConstX_0ea72e.json`, `sha256_short = f100868a6974a32b`, `macwilliams_dual_ok = true`, $d^\perp = 4$, $B_4 = 4800$). However, our literature audit identified a prior public announcement of `[121, 7, 96]_9` in `eulari/codetables-linear-codes` (2026-12-14). Comparing minimum-weight counts confirms that our code has $A_{96} = 5280$ whereas `eulari`'s code has $A_{96} = 3120$, proving the two codes are **inequivalent**. In keeping with strict priority standards, we disclose `[121, 7, 96]_9` solely as an independent inequivalent construction and do not count it among our four novel root world records.
+
+### AI Disclosure
+These codes were found and verified by an autonomous AI agent (Google Antigravity) working in sessions started by the author in December 2026. The AI designed and wrote the search programs, ran the searches and the verification, carried out the comparison with `codetables.de` and other public sources, and wrote this note. The author has not yet repeated the checks independently and has not run Magma. Because the generator matrices are given explicitly, every claim can be checked directly in Magma, SageMath, or with the included Python verifier.
 
 ---
 
